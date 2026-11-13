@@ -1,25 +1,43 @@
-#ifndef COURSE_H
-#define COURSE_H
-
-#include <iostream>
+#pragma once
 #include <string>
 #include <vector>
 using namespace std;
 
-class Course
-{
+class Course {
+private:
+    string code, name, teacher, department;
+    int credit, semester;
 public:
-    string courseCode;
-    string courseName;
-    string teacherName;
-    int credits;
+    Course();
+    Course(string code, string name, string teacher, string department, int credit, int semester);
+
+    string getCode() const { return code; }
+    string getName() const { return name; }
+    string getTeacher() const { return teacher; }
+    string getDepartment() const { return department; }
+    int getCredit() const { return credit; }
+    int getSemester() const { return semester; }
+    bool isValid() const { return !code.empty(); }
+
+    string toFileLine() const;                  // file e save korar format
+    static Course fromFileLine(const string&);  // file theke porar format
+    void display() const;
 };
 
-void addCourse(vector<Course>& courses);
-void displayAllCourses(const vector<Course>& courses);
-void searchCourse(const vector<Course>& courses);
-void displayCourseDetails(const vector<Course>& courses);
-void saveCoursesToFile(const vector<Course>& courses);
-void loadCoursesFromFile(vector<Course>& courses);
+class CourseManager {
+private:
+    vector<Course> courses;   // Vector (dynamic storage)
+    string fileName;
+public:
+    CourseManager(const string& file);
+    void load();
+    void save() const;
 
-#endif
+    void addCourse();
+    void viewAll() const;
+    void searchCourse() const;     // Linear search
+    void sortByName();             // Sorting
+    void filterCourses() const;    // semester / department filter
+    const Course* findByCode(const string& code) const;
+    const vector<Course>& getCourses() const { return courses; }
+};
