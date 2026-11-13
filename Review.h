@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 // Review.h  -- Member 2
 #pragma once
 #include <string>
@@ -61,3 +62,6 @@ public:
     double avgExam(const string& code) const;
     double avgAssignment(const string& code) const;
 };
+=======
+
+>>>>>>> 5f99412fde8f81b8a6d9634ea377dbb893c1b826
