@@ -47,3 +47,50 @@ Tip Tip::fromFileLine(const string& line) {
     if (p.size() < 3) return Tip();
     return Tip(p[0], p[1], p[2]);
 }
+void Tip::display() const { cout << "  [" << category << "] " << text << "\n"; }
+//--------ReviewManager------
+
+ReviewManager::ReviewManager(const string& rf, const string& tf) : reviewFile(rf), tipFile(tf) {}
+
+void ReviewManager::load() {
+    string line;
+    ifstream rin(reviewFile);
+    while (getline(rin, line)) {
+        Review r = Review::fromFileLine(line);
+        if (r.isValid()) reviews.push_back(r);
+    }
+    ifstream tin(tipFile);
+    while (getline(tin, line)) {
+        Tip t = Tip::fromFileLine(line);
+        if (t.isValid()) tips.push_back(t);
+    }
+}
+
+void ReviewManager::save() const {
+    ofstream rout(reviewFile);
+    for (const Review& r : reviews) rout << r.toFileLine() << "\n";
+    ofstream tout(tipFile);
+    for (const Tip& t : tips) tout << t.toFileLine() << "\n";
+}
+
+void ReviewManager::addReview(const string& code, const string& reviewer) {
+    cout << "\n--- Add Review for " << code << " ---\n";
+    int rating = readInt("Rating (1-5): ", 1, 5);
+    int exam = readInt("Exam difficulty (1=Easy, 2=Medium, 3=Hard): ", 1, 3);
+    int assign = readInt("Assignment difficulty (1=Easy, 2=Medium, 3=Hard): ", 1, 3);
+    string comment = readLine("Course experience: ");
+    string wish = readLine("What I wish I knew: ");
+    reviews.push_back(Review(code, reviewer, rating, (Difficulty)exam,
+                             (Difficulty)assign, comment, wish));
+    save();
+    cout << "Review save hoyeche!\n";
+}
+
+void ReviewManager::viewReviews(const string& code) const {
+    cout << "\n--- Reviews for " << code << " ---\n";
+    bool found = false;
+    for (const Review& r : reviews)
+        if (toLower(r.getCourseCode()) == toLower(code)) { r.display(); found = true; }
+    if (!found) cout << "Ekhono kono review nai.\n";
+    else cout << "Average rating: " << avgRating(code) << "/5\n";
+}
