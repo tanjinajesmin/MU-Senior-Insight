@@ -83,7 +83,7 @@ void ReviewManager::addReview(const string& code, const string& reviewer) {
     reviews.push_back(Review(code, reviewer, rating, (Difficulty)exam,
                              (Difficulty)assign, comment, wish));
     save();
-    cout << "Review save hoyeche!\n";
+    cout << "Review saved successfully!\n";
 }
 
 void ReviewManager::viewReviews(const string& code) const {
@@ -91,6 +91,57 @@ void ReviewManager::viewReviews(const string& code) const {
     bool found = false;
     for (const Review& r : reviews)
         if (toLower(r.getCourseCode()) == toLower(code)) { r.display(); found = true; }
-    if (!found) cout << "Ekhono kono review nai.\n";
+    if (!found) cout << "There are no review yet.\n";
     else cout << "Average rating: " << avgRating(code) << "/5\n";
+}
+void ReviewManager::addTip(const string& code) {
+    cout << "1. Exam\n2. Lab/Assignment\n3. Course advice\n";
+    int c = readInt("Category: ", 1, 3);
+    string cat = (c == 1) ? "Exam" : (c == 2) ? "Lab/Assignment" : "Advice";
+    string text = readLine("Tip likhun: ");
+    tips.push_back(Tip(code, cat, text));
+    save();
+    cout << "Tip saved successfully!\n";
+}
+
+void ReviewManager::viewTips(const string& code) const {
+    cout << "\n--- Senior Tips for " << code << " ---\n";
+    bool found = false;
+    for (const Tip& t : tips)
+        if (toLower(t.getCourseCode()) == toLower(code)) { t.display(); found = true; }
+    if (!found) cout << "No Tips.\n";
+}
+
+int ReviewManager::reviewCount(const string& code) const {
+    int n = 0;
+    for (const Review& r : reviews)
+        if (toLower(r.getCourseCode()) == toLower(code)) n++;
+    return n;
+}
+
+double ReviewManager::avgRating(const string& code) const {
+    int n = reviewCount(code);
+    if (n == 0) return 0;
+    double sum = 0;
+    for (const Review& r : reviews)
+        if (toLower(r.getCourseCode()) == toLower(code)) sum += r.getRating();
+    return sum / n;
+}
+
+double ReviewManager::avgExam(const string& code) const {
+    int n = reviewCount(code);
+    if (n == 0) return 0;
+    double sum = 0;
+    for (const Review& r : reviews)
+        if (toLower(r.getCourseCode()) == toLower(code)) sum += r.getExamDiff();
+    return sum / n;
+}
+
+double ReviewManager::avgAssignment(const string& code) const {
+    int n = reviewCount(code);
+    if (n == 0) return 0;
+    double sum = 0;
+    for (const Review& r : reviews)
+        if (toLower(r.getCourseCode()) == toLower(code)) sum += r.getAssignDiff();
+    return sum / n;
 }
