@@ -61,7 +61,7 @@ void ResourceManager::addResource(const string& code) {
     string link = readLine("Link / details: ");
     items.push_back(Resource(code, (ResourceType)t, title, link));
     save();
-    cout << "Resource add hoyeche!\n";
+    cout << "Resource not added!\n";
 }
 
 void ResourceManager::viewResources(const string& code) const {
@@ -69,5 +69,5 @@ void ResourceManager::viewResources(const string& code) const {
     bool found = false;
     for (const Resource& r : items)
         if (toLower(r.getCourseCode()) == toLower(code)) { r.display(); found = true; }
-    if (!found) cout << "Kono resource nai.\n";
+    if (!found) cout << "No resources available.\n";
 }
