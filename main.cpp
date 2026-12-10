@@ -34,7 +34,7 @@ string askCourseCode(const CourseManager& cm) {
     string code = readLine("Course code: ");
     const Course* c = cm.findByCode(code);
     if (!c) {
-        cout << "Ei code e kono course nai.\n";
+        cout << "There are no courses in this code.\n";
         return "";
     }
     return c->getCode();
