@@ -16,7 +16,7 @@ inline int readInt(const string& prompt, int lo, int hi) {
             cin.ignore(10000, '\n');
             return v;
         }
-        cout << "  Invalid input! " << lo << " theke " << hi << " er moddhe number din.\n";
+        cout << "  Invalid input! " << lo << " to " << hi << " Put a number in it.\n";
         cin.clear();
         cin.ignore(10000, '\n');
     }
@@ -32,7 +32,7 @@ inline string readLine(const string& prompt) {
             replace(s.begin(), s.end(), '|', '/');
             return s;
         }
-        cout << "  Khali rakha jabe na!\n";
+        cout << "  It cannot be left blank!\n";
     }
 }
 
