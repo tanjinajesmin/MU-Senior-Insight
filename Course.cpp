@@ -28,7 +28,7 @@ Course Course::fromFileLine(const string& line) {
 }
 
 void Course::display() const {
-    cout << left << setw(10) << code << setw(30) << name
+    cout << left << setw(10) << code << setw(36) << name
          << setw(18) << teacher << setw(8) << department
          << "Cr:" << credit << "  Sem:" << semester << "\n";
 }
