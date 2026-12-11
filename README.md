@@ -34,7 +34,7 @@ closes.
 | Member | Student ID | Part of the project |
 |---|---|---|
 | Tanjina Akter Jesmin | 253-115-078 | Main menu, integration, course comparison, sorting by rating, study resources, input validation |
-| Priyanka Rani Baishunab | 253-115-056 | Course management (add, view, search, sort, filter courses) |
+| Priyanka Baishnab | 253-115-056 | Course management (add, view, search, sort, filter courses) |
 | Nasima Begum | 253-115-071 | Senior reviews and tips |
 
 ## Institution
