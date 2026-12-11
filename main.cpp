@@ -50,12 +50,12 @@ void compareCourses(const CourseManager& cm, const ReviewManager& rm) {
     const Course* c2 = cm.findByCode(b);
 
     cout << fixed << setprecision(1);
-    cout << left << setw(22) << "" << setw(28) << c1->getCode() << c2->getCode() << "\n";
-    cout << left << setw(22) << "Name" << setw(28) << c1->getName() << c2->getName() << "\n";
-    cout << left << setw(22) << "Credit" << setw(28) << c1->getCredit() << c2->getCredit() << "\n";
-    cout << left << setw(22) << "Avg Rating" << setw(28) << rm.avgRating(a) << rm.avgRating(b) << "\n";
-    cout << left << setw(22) << "Exam Difficulty" << setw(28) << rm.avgExam(a) << rm.avgExam(b) << "\n";
-    cout << left << setw(22) << "Assignment Difficulty" << setw(28) << rm.avgAssignment(a) << rm.avgAssignment(b) << "\n";
+    cout << left << setw(22) << "" << setw(36) << c1->getCode() << c2->getCode() << "\n";
+    cout << left << setw(22) << "Name" << setw(36) << c1->getName() << c2->getName() << "\n";
+    cout << left << setw(22) << "Credit" << setw(36) << c1->getCredit() << c2->getCredit() << "\n";
+    cout << left << setw(22) << "Avg Rating" << setw(36) << rm.avgRating(a) << rm.avgRating(b) << "\n";
+    cout << left << setw(22) << "Exam Difficulty" << setw(36) << rm.avgExam(a) << rm.avgExam(b) << "\n";
+    cout << left << setw(22) << "Assignment Difficulty" << setw(36) << rm.avgAssignment(a) << rm.avgAssignment(b) << "\n";
 }
 
 struct RatedCourse {
@@ -78,8 +78,8 @@ void sortByRating(const CourseManager& cm, const ReviewManager& rm) {
 
     cout << "\n--- Courses by Rating (High -> Low) ---\n" << fixed << setprecision(1);
     for (const RatedCourse& rc : list)
-        cout << left << setw(10) << rc.course->getCode() << setw(30)
-             << rc.course->getName() << rc.rating << "/5\n";
+        cout << left << setw(10) << rc.course->getCode() << setw(36)
+             << rc.course->getName() << " " << rc.rating << "/5\n";
 }
 
 void moreMenu(CourseManager& cm) {
