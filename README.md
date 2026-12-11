@@ -2,25 +2,26 @@
 
 ### Senior-to-Junior Course Guide
 
-A C++ based Senior-to-Junior Course Guide
-for Metropolitan University students.
+A C++ console application for Metropolitan University students. Seniors share
+reviews, tips and study resources for each course, and juniors use them to
+choose and prepare for their courses.
 
 ## Project Overview
 
-MU Senior Insight is a console-based
-application that helps students explore
-courses, read senior reviews, and make
-better academic decisions.
+After logging in with a name and student ID, a student can browse the course
+list, search or filter it, read and add reviews, and compare two courses side
+by side. All data is saved in text files, so nothing is lost when the program
+closes.
 
 ## Key Features
 
-- Course Directory
-- Senior Reviews
-- Study Resources
-- Senior Tips
-- Course Comparison
-- Search and Filter
-- Data Storage
+- Course directory with search, sort by name, and filter by semester or department
+- Senior reviews with a rating out of 5 and exam and assignment difficulty
+- Senior tips for exams, labs and general course advice
+- Study resources (books, YouTube links, notes, previous questions)
+- Side-by-side comparison of two courses
+- Courses sorted by average rating
+- Input validation and file-based data storage
 
 ## Technologies Used
 
@@ -30,17 +31,13 @@ better academic decisions.
 
 ## Developed By
 
-**Team Members:**
-
-1. Tanjina Akter Jesmin
-   - Student ID: 253-115-078
-
-2. Priyanka Rani Baishunab
-   - Student ID: 253-115-056
-
-3. Nasima Begum
-   - Student ID: 253-115-071
+| Member | Student ID | Part of the project |
+|---|---|---|
+| Tanjina Akter Jesmin | 253-115-078 | Main menu, integration, course comparison, sorting by rating, study resources, input validation |
+| Priyanka Rani Baishunab | 253-115-056 | Course management (add, view, search, sort, filter courses) |
+| Nasima Begum | 253-115-071 | Senior reviews and tips |
 
 ## Institution
-Metropolitan University
+
+Metropolitan University, Sylhet
 Department of CSE
