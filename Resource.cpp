@@ -61,7 +61,7 @@ void ResourceManager::addResource(const string& code) {
     string link = readLine("Link / details: ");
     items.push_back(Resource(code, (ResourceType)t, title, link));
     save();
-    cout << "Resource not added!\n";
+    cout << "Resource added successfully!\n";
 }
 
 void ResourceManager::viewResources(const string& code) const {

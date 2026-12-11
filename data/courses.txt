@@ -1,0 +1,2 @@
+CSE-1111|Structured Programming Language|Sample Teacher|CSE|3|1
+CSE-1213|Object Oriented Programming|Sample Teacher|CSE|3|2
