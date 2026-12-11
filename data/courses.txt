@@ -1,2 +1,10 @@
-CSE-1111|Structured Programming Language|Sample Teacher|CSE|3|1
-CSE-1213|Object Oriented Programming|Sample Teacher|CSE|3|2
+CSE-121|Structured Programming|TBA|CSE|3|1
+CSE-125|Discrete Mathematics|TBA|CSE|3|1
+CSE-133|Data Structure|TBA|CSE|3|2
+CSE-211|Digital Logic Design|TBA|CSE|3|3
+CSE-221|Object Oriented Programming|TBA|CSE|3|4
+CSE-223|Database Management System|TBA|CSE|3|4
+CSE-231|Algorithm|TBA|CSE|3|4
+CSE-311|Computer Networks|TBA|CSE|3|5
+CSE-321|Operating System|TBA|CSE|3|6
+CSE-421|Artificial Intelligence|TBA|CSE|3|8
