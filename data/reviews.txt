@@ -1,0 +1,23 @@
+CSE-121|Rahim Uddin|5|2|2|Great first course. Lots of C practice and the labs were fun once loops clicked.|Practice pattern printing and loops early, they come in every exam.
+CSE-121|Sadia Islam|4|2|1|Easy if you code every day. Theory part is small.|Do not skip lab tasks, lab marks add up fast.
+CSE-121|Arif Hossain|4|3|2|Pointers and arrays in the final were tough for me.|Learn pointers properly before the mid term.
+CSE-125|Nusrat Jahan|3|3|2|Lots of proofs and logic, feels different from programming.|Solve the exercise problems from Rosen, not just read them.
+CSE-125|Tanvir Ahmed|4|2|2|Sets, relations and graphs were interesting.|Make a formula sheet for counting and probability.
+CSE-133|Mehedi Hasan|5|3|3|Most important course for the whole degree. Hard but worth it.|Implement every data structure yourself, do not just memorize code.
+CSE-133|Farzana Akter|4|3|2|Linked list and tree questions were long in the exam.|Draw diagrams while tracing linked list and tree code.
+CSE-133|Shakil Ahmed|4|2|3|Assignments took a lot of time but taught a lot.|Start assignments the day they are given.
+CSE-211|Jannatul Ferdous|4|2|2|Truth tables and K-maps are easy once practiced.|Practice K-map simplification many times before exam.
+CSE-211|Rafiq Islam|3|3|2|Sequential circuits part was confusing.|Watch flip-flop timing diagrams on YouTube.
+CSE-221|Sumaiya Rahman|5|2|2|Classes, inheritance and polymorphism made coding feel organized.|Build one small project using OOP, it makes everything clear.
+CSE-221|Imran Khan|4|2|3|Lab project took a lot of time but was fun.|Understand virtual functions and constructors order well.
+CSE-223|Mim Chowdhury|5|2|2|SQL queries are very practical and useful for jobs.|Practice joins and normalization with real examples.
+CSE-223|Nayeem Hasan|4|3|2|ER diagram and normalization questions need careful thinking.|Learn the difference between 2NF, 3NF and BCNF clearly.
+CSE-231|Sabbir Rahman|4|3|3|Hard course but very important for problem solving.|Do some competitive programming problems alongside the course.
+CSE-231|Tahmina Begum|3|3|3|DP and graph algorithms were the hardest part.|Write out recurrence relations by hand before coding.
+CSE-231|Ashik Mahmud|5|3|2|Teacher explained complexity analysis really well.|Master Big-O early, every chapter uses it.
+CSE-311|Riya Das|4|2|2|OSI and TCP/IP layers are mostly theory.|Use Cisco Packet Tracer for the lab, it helps a lot.
+CSE-311|Hasib Uddin|4|3|2|Subnetting questions come in every exam.|Practice subnetting until you can do it fast.
+CSE-321|Afsana Mim|4|3|2|Scheduling and deadlock topics need a lot of practice.|Solve CPU scheduling Gantt chart problems many times.
+CSE-321|Junaid Ahmed|3|3|3|Lab with Linux commands and threads was new for me.|Get comfortable with the Linux terminal before the course.
+CSE-421|Sharmin Akter|5|2|2|Search algorithms and intro to ML were very interesting.|Brush up on Python before this course.
+CSE-421|Kamrul Hasan|4|3|3|Project part was heavy but rewarding.|Pick the project topic early and keep it small.

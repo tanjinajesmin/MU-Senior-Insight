@@ -1,0 +1,24 @@
+CSE-121|Exam|Previous year questions repeat a lot, solve the last 3 years.
+CSE-121|Lab/Assignment|Type the code yourself, do not copy from friends.
+CSE-121|Advice|Practice at least 2 problems every day on any online judge.
+CSE-125|Exam|Proof questions carry high marks, practice writing them step by step.
+CSE-125|Advice|Rosen's book exercises are enough for this course.
+CSE-133|Exam|Expect questions on stack, queue, linked list and BST in every exam.
+CSE-133|Lab/Assignment|Test your code with edge cases like empty list or one node.
+CSE-133|Advice|Visualgo.net helps you see how data structures work.
+CSE-211|Exam|K-map and combinational circuit design are always in the final.
+CSE-211|Lab/Assignment|Check every IC pin connection twice in the hardware lab.
+CSE-221|Exam|Be ready to write a full class with constructor and destructor.
+CSE-221|Lab/Assignment|Keep the lab project in separate .h and .cpp files.
+CSE-221|Advice|Learn basic STL (vector, map, sort) along with OOP.
+CSE-223|Exam|SQL query writing is a big part of the exam.
+CSE-223|Lab/Assignment|Install MySQL early and practice queries at home.
+CSE-231|Exam|Know time complexity of every algorithm in the syllabus.
+CSE-231|Lab/Assignment|Code sorting algorithms and compare their running times.
+CSE-231|Advice|Abdul Bari's algorithm videos explain things very clearly.
+CSE-311|Exam|Subnetting and IP addressing always come in the exam.
+CSE-311|Lab/Assignment|Save your Packet Tracer files after every lab.
+CSE-321|Exam|Practice Banker's algorithm and page replacement problems.
+CSE-321|Advice|Read the Galvin book chapter summaries before class.
+CSE-421|Exam|A*, BFS and DFS tracing questions are common.
+CSE-421|Advice|Start the AI project early, it takes longer than you think.

@@ -1,0 +1,24 @@
+CSE-121|1|Teach Yourself C by Herbert Schildt|Available in MU central library
+CSE-121|2|C Programming Bangla tutorials|Search "C programming bangla" on YouTube
+CSE-121|4|Structured Programming previous questions (last 3 years)|Ask CR or collect from the department seminar library
+CSE-125|1|Discrete Mathematics and Its Applications by Kenneth Rosen|Main textbook, available in MU library
+CSE-125|3|Discrete Math hand notes by seniors|Collect from the class group drive
+CSE-133|1|Data Structures by Seymour Lipschutz (Schaum's Outline)|Available in MU library
+CSE-133|2|Data structure visualizations|https://visualgo.net
+CSE-133|4|Data Structure previous questions|Department seminar library
+CSE-211|1|Digital Logic and Computer Design by M. Morris Mano|Main textbook
+CSE-211|2|Digital Electronics lectures by Neso Academy|https://www.youtube.com/@nesoacademy
+CSE-221|1|Object Oriented Programming with C++ by E. Balagurusamy|Main textbook
+CSE-221|2|C++ OOP tutorial|Search "C++ OOP full course" on YouTube
+CSE-221|3|OOP lab manual and class notes|Class group drive
+CSE-223|1|Database System Concepts by Silberschatz, Korth and Sudarshan|Main textbook
+CSE-223|2|SQL practice|https://www.w3schools.com/sql
+CSE-231|1|Introduction to Algorithms (CLRS)|Reference book, available in MU library
+CSE-231|2|Abdul Bari algorithm lectures|https://www.youtube.com/@abdul_bari
+CSE-231|4|Algorithm previous questions|Department seminar library
+CSE-311|1|Computer Networking: A Top-Down Approach by Kurose and Ross|Main textbook
+CSE-311|3|Subnetting practice sheet|Class group drive
+CSE-321|1|Operating System Concepts by Galvin|Main textbook
+CSE-321|2|Operating System lectures by Neso Academy|https://www.youtube.com/@nesoacademy
+CSE-421|1|Artificial Intelligence: A Modern Approach by Russell and Norvig|Main textbook
+CSE-421|3|AI class slides and notes|Class group drive
